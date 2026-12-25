@@ -1,0 +1,1 @@
+- [Mac setup state](mac-setup-state.md) — Node in ~/.local, PATH fix, local-only git identity, port 5173
