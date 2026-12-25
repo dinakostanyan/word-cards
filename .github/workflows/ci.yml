@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v7
         with:
-          node-version: lts/*
+          node-version: 24
           cache: npm
       - run: npm ci                     # installs exactly what package-lock.json says
       - run: npx tsc --noEmit           # type check
