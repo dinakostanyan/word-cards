@@ -1,0 +1,1 @@
+- [Reply in Armenian](reply-in-armenian.md) — all explanations and results in Armenian; commands and code stay in English
